@@ -2,6 +2,7 @@ import React from 'react'
 import { Inter } from 'next/font/google'
 import './globals.css'
 import { Providers } from '@/app/providers'
+import VnocAnalytics from "@/components/analytics/VnocAnalytics";
 
 const inter = Inter({ subsets: ['latin'] })
 
@@ -13,6 +14,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={inter.className}>
+        <VnocAnalytics />
         <Providers>
           {children}
         </Providers>
